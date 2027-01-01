@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+  <title>Checkout | Nimbo Backup</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="top">
+    <a href="/" class="brand"><img src="img/logo.svg" alt="Nimbo, home" width="96" height="28"></a>
+    <button class="icon-btn" id="help"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 20 20"><circle cx="10" cy="10" r="9" fill="none" stroke="currentColor"/><path d="M10 14v1M8 8a2 2 0 1 1 2 3v1" stroke="currentColor" fill="none"/></svg></button>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section class="hero">
+      <img class="hero-img" src="img/hero.svg" loading="lazy" alt="">
+      <h1>Your files, safe in every room</h1>
+      <p class="lead">Automatic backup for up to 5 computers. Restore any version from the last 30 days.</p>
+      <p class="timer">Offer ends in <strong id="clock">09:59</strong></p>
+    </section>
+
+    <section aria-labelledby="plans-title">
+      <h2 id="plans-title">Choose a plan</h2>
+      <div class="plans">
+        <div class="plan" onclick="pick(this, 'solo')">
+          <h3>Solo</h3>
+          <p class="price">$4 <small>per month</small></p>
+          <p class="muted">1 computer, 200 GB</p>
+        </div>
+        <div class="plan selected" onclick="pick(this, 'home')">
+          <h3>Home</h3>
+          <p class="price">$9 <small>per month</small></p>
+          <p class="muted">5 computers, 2 TB. Billed monthly, cancel any time.</p>
+        </div>
+      </div>
+      <p>Need more than 5 computers? Read about <a href="/teams">Nimbo for teams</a> or write to us, we answer on the same day.</p>
+    </section>
+
+    <form id="checkout" novalidate>
+      <h2>Your details</h2>
+
+      <div class="field">
+        <input id="email" name="email" type="text" placeholder="Email address">
+      </div>
+
+      <div class="field">
+        <label for="name">Name on card</label>
+        <input id="name" name="name" type="text" autocomplete="cc-name">
+      </div>
+
+      <div class="field">
+        <label for="card">Card number</label>
+        <input id="card" name="card" type="text" placeholder="1234 1234 1234 1234">
+      </div>
+
+      <div class="row">
+        <div class="field">
+          <label for="exp">Expiry date</label>
+          <input id="exp" name="exp" type="text" autocomplete="cc-exp" inputmode="numeric" placeholder="MM / YY">
+        </div>
+        <div class="field">
+          <label for="cvc">Security code</label>
+          <input id="cvc" name="cvc" type="text" autocomplete="cc-csc" inputmode="numeric">
+        </div>
+      </div>
+
+      <label class="check">
+        <input type="checkbox" id="care" name="care" checked>
+        Add Nimbo Care, $3 per month
+      </label>
+
+      <table class="summary">
+        <caption>Order summary</caption>
+        <tbody>
+          <tr><th scope="row">Plan</th><td id="plan-price">$9.00</td></tr>
+          <tr><th scope="row">Nimbo Care</th><td id="care-price">$3.00</td></tr>
+          <tr><th scope="row">Total per month</th><td id="total">$12.00</td></tr>
+        </tbody>
+      </table>
+
+      <button class="primary" type="submit" id="pay">Pay now</button>
+      <p class="muted">Your card is charged today. You can cancel in Settings.</p>
+    </form>
+
+    <section>
+      <h2>Saved cards</h2>
+      <ul class="cards" id="cards">
+        <li>Visa ending in 4242 <button type="button" class="link" onclick="removeCard(this, 1)">Delete</button></li>
+        <li>Mastercard ending in 5100 <button type="button" class="link" onclick="removeCard(this, 2)">Delete</button></li>
+      </ul>
+    </section>
+  </main>
+
+  <div class="overlay" id="upsell" hidden>
+    <div class="modal">
+      <h2>Wait! Protect the whole family</h2>
+      <p>Add 5 more computers for $2 per month.</p>
+      <button class="primary" type="button" onclick="acceptUpsell()">Yes, protect my family</button>
+      <button class="link" type="button" onclick="closeUpsell()">No, I don't care about losing our photos</button>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status"></div>
+  <script src="app.js"></script>
+</body>
+</html>

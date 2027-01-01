@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: seeded-checkout
+expected_outcome: |
+  A prioritised audit that finds the seeded defects, puts deception and blocked tasks first, leaves correct code alone, and backs each important finding with a source, a reason and an honest expected impact.
+context:
+  scaffold_script: place-files.sh
