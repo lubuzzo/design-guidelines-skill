@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: medication-reminder
+expected_outcome: |
+  A clickable phone-first prototype where the older person confirms today's doses with very little effort and the relative can see whether doses were taken, with states, accessibility and honest decisions with sources.

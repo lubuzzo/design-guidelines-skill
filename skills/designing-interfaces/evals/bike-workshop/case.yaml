@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: bike-workshop
+expected_outcome: |
+  A working prototype with a counter view for the laptop and a bench view for the phone, in which every bike's real stage is visible, approvals and waiting bikes cannot be forgotten, and a customer's question is answered in seconds.

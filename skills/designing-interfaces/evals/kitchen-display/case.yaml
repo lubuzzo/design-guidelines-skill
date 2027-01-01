@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: kitchen-display
+expected_outcome: |
+  A working kitchen order screen for a wall tablet, readable from a distance and usable with dirty hands, plus a phone view of ready orders, that stays clear with 20 open orders and recovers from mistakes.
