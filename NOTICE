@@ -1,0 +1,42 @@
+Design guidelines skills
+Copyright 2027 Lucas Buzzo
+
+Licensed under the Apache License, Version 2.0 (see LICENSE), except for the
+parts listed under "Revenue-Centric Design" below, which keep their own terms.
+
+If you redistribute this work or something built on it, keep this file with it.
+
+
+REVENUE-CENTRIC DESIGN: DIFFERENT TERMS APPLY
+
+Parts of references/conversion.md are based on Revenue-Centric Design: the
+items marked [RCD] and those that name RCD under "Who".
+
+  Ideas, frameworks and the term: Richard (@richardrx), https://x.com/richardrx
+  Curated as an agent skill by:   Hélio Costa (@heliocosta), https://x.com/heliocosta
+  Source: https://github.com/heliocosta-dev/revenue-centric-design
+
+Those parts are source-available, not open source. Their licence is included in
+full in references/LICENSE-revenue-centric-design.txt. It requires attribution
+to Richard with a link to the source, requires the licence to travel with every
+copy or derivative, and FORBIDS USE for betting, casino, gambling or other
+real-money games of chance, loot boxes and real-money-gaming mechanics included.
+
+The skills as distributed contain those parts. Do not use them for such products.
+
+
+OTHER SOURCES
+
+Paraphrased, credited and linked. No text was copied beyond short attributed
+phrases, and none of their code is bundled.
+
+  Apple Human Interface Guidelines      Apple's own terms
+  Modern Web Guidance (Google Chrome)   Apache-2.0
+  Web Interface Guidelines (Vercel)     MIT
+  web.dev and Web Vitals (Google)       their own terms
+  WCAG, Understanding and APG (W3C)     W3C terms
+  axe-core (Deque)                      MPL-2.0; installed at run time
+  Behavioral Design Skills (rastian)    no licence found; cited only
+  NN/g, Baymard, GOV.UK and others      their own terms
+
+Every page used is listed in the README of the repository.
